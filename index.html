@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="موقع بورتفوليو احترافي لمطور مواقع وتطبيقات حديثة." />
+    <title>محي الدين العنسي | البورتفوليو</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+  </head>
+  <body>
+ 
+    <div class="loader" aria-hidden="true">
+      <div class="loader__ring"></div>
+      <p>نصنع تجربة راقية</p>
+    </div>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero">
+        <span class="brand__mark"></span>
+        <span class="brand__text">محي الدين العنسي</span>
+      </a>
+      <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="#about" data-scroll>من أنا</a>
+        <a href="#projects" data-scroll>الأعمال</a>
+        <a href="#skills" data-scroll>المهارات</a>
+        <a href="#workflow" data-scroll>العملية</a>
+        <a href="#contact" data-scroll>تواصل</a>
+        <a class="site-nav__cta" href="#contact">وظفني</a>
+      </nav>
+  </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero__background" aria-hidden="true">
+          <div class="hero__grid"></div>
+          <div class="orb orb--one"></div>
+          <div class="orb orb--two"></div>
+          <div class="orb orb--three"></div>
+        </div>
+
+        <div class="container hero__layout">
+          <div class="hero__content" data-aos="fade-up">
+            <span class="section-label">بورتفوليو</span>
+            <h1>مطور مواقع وتطبيقات احترافي</h1>
+            <p class="hero__subtitle">مطور ويب Full Stack • مطور Flutter</p>
+            <p class="hero__description">
+              أختص في بناء مواقع حديثة وتطبيقات جوال متقنة باستخدام Flutter و Oracle APEX و Firebase، وأدمج تقنيات الذكاء الاصطناعي وإنترنت الأشياء لأحول الأفكار إلى منتجات سريعة، قابلة للتوسع، ومميزة بصريًا.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">عرض الأعمال</a>
+              <a class="btn btn--secondary" href="#contact">تواصل معي</a>
+            </div>
+            <div class="hero__highlights">
+              <span class="stat-pill"><i class="fa-solid fa-bolt"></i> تسليم سريع</span>
+              <span class="stat-pill"><i class="fa-solid fa-shield-halved"></i> أنظمة موثوقة</span>
+              <span class="stat-pill"><i class="fa-solid fa-star"></i> واجهات راقية</span>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-aos="zoom-in" data-aos-delay="150">
+            <div class="hero__visual-card glass-card">
+              <div class="floating-card floating-card--one">
+                <span>UI/UX</span>
+                <strong>واجهات تفاعلية</strong>
+              </div>
+              <div class="floating-card floating-card--two">
+                <span>Flutter</span>
+                <strong>متعددة المنصات</strong>
+              </div>
+              <div class="hero__terminal" dir="ltr">
+                <div class="hero__terminal-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="hero__terminal-code">
+                  <p><span class="code-accent">const</span> developer = <span class="code-accent">'MohiEldinAlansi'</span>;</p>
+                  <p><span class="code-accent">if</span> (idea.isGreat) {</p>
+                  <p>&nbsp;&nbsp;buildAwesomeProduct();</p>
+                  <p>}</p>
+                </div>
+              </div>
+            </div>
+            <div class="hero__visual-ring"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--about">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="section-label">من أنا</span>
+            <h2>أبني تجارب رقمية بأقصى قدر من الوعي والتفصيل.</h2>
+            <p>أجمع بين الاستراتيجية والتصميم والبرمجة لبناء منتجات تبدو بسيطة وتعمل بكفاءة عالية.</p>
+          </div>
+          <div class="about-grid">
+            <div class="about-card glass-card" data-aos="fade-right">
+              <h3>عن شغفي</h3>
+              <p>أنا مطور يركز على بناء منتجات مصممة بعناية للشركات الناشئة والمشاريع التجارية الطموحة.</p>
+              <p>أهتم بالوضوح البصري، وقابلية التوسع في قواعد البيانات، والربط الذكي مع واجهات برمجية (APIs) متقدمة.</p>
+            </div>
+            <div class="about-card glass-card" data-aos="fade-left">
+              <h3>فلسفتي</h3>
+              <p>المنتج الجيد يجب أن يكون بسيطًا وسريعًا ومميزًا؛ لذلك أركز على تجربة المستخدم والهندسة المتينة والنتائج الملموسة.</p>
+              <p>كل تفصيل مهم، من استقرار التطبيق إلى سلاسة الحركة وصولًا إلى سهولة الاستخدام.</p>
+            </div>
+          </div>
+
+          <div class="timeline" data-aos="fade-up">
+            <article class="timeline-card glass-card">
+              <span>الرؤية</span>
+              <h3>البناء بهدف</h3>
+              <p>أحب تحويل الأفكار المجردة إلى واجهات جميلة وأنظمة موثوقة وممتعة للاستخدام.</p>
+            </article>
+            <article class="timeline-card glass-card">
+              <span>الخبرة</span>
+              <h3>أنظمة متكاملة</h3>
+              <p>قمت بتسليم حلول مخصصة تشمل الأنظمة المحاسبية، تطبيقات الهواتف، وأنظمة إنترنت الأشياء (IoT).</p>
+            </article>
+            <article class="timeline-card glass-card">
+              <span>النهج</span>
+              <h3>تطوير موجه بالذكاء</h3>
+              <p>أجمع بين المنطق البرمجي الصلب والتقنيات الحديثة كتحليل الصور والذكاء الاصطناعي لتقديم تجارب استثنائية.</p>
+            </article>
+          </div>
+
+          <div class="stats-grid" data-aos="fade-up">
+            <article class="stat-card glass-card">
+              <strong data-count="30">0</strong>
+              <span>مشروعًا برمجيًا</span>
+            </article>
+            <article class="stat-card glass-card">
+              <strong data-count="4">0</strong>
+              <span>سنوات دراسة وخبرة</span>
+            </article>
+            <article class="stat-card glass-card">
+              <strong data-count="15">0</strong>
+              <span>تقنية وأداة احترافية</span>
+            </article>
+            <article class="stat-card glass-card">
+              <strong data-count="100">0</strong>
+              <span>% التزام بالجودة</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section section--projects">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="section-label">أبرز الأعمال</span>
+            <h2>أعمال مختارة تجمع بين الأداء والوضوح.</h2>
+            <p>كل مشروع يعكس توازنًا بين التصميم المتميز والتنفيذ القوي والاهتمام بالتفاصيل التقنية.</p>
+          </div>
+
+          <div class="project-toolbar" data-aos="fade-up">
+            <div class="filter-group">
+              <button class="filter-chip is-active" data-filter="all">الكل</button>
+              <button class="filter-chip" data-filter="web">ويب و SaaS</button>
+              <button class="filter-chip" data-filter="mobile">موبايل</button>
+              <button class="filter-chip" data-filter="iot">إنترنت الأشياء</button>
+            </div>
+            <label class="search-box" aria-label="بحث في المشاريع">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input id="projectSearch" type="search" placeholder="ابحث عن مشروع" />
+            </label>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card glass-card" data-category="web" data-title="فرويلكس" data-tags="oracle apex saas management">
+              <div class="project-card__image">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="نظام فرويلكس (Fruolix)" />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>SaaS / Web</span>
+                  <span>إدارة أعمال</span>
+                </div>
+                <h3>نظام فرويلكس (Fruolix)</h3>
+                <p>نظام إدارة وتوزيع متكامل لعلامة تجارية متخصصة في إنتاج العصائر، مع لوحة تحكم مخصصة لإدارة المستثمرين ونقاط التوزيع.</p>
+                <div class="project-card__tags">
+                  <span>Oracle APEX</span><span>SQL</span><span>Dashboard</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="#contact">تفاصيل</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card" data-category="mobile" data-title="محلل الوصفات الطبية" data-tags="flutter ai vision">
+              <div class="project-card__image">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80" alt="تطبيق تحليل الوصفات" />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>موبايل</span>
+                  <span>Flutter</span>
+                </div>
+                <h3>محلل الوصفات الطبية</h3>
+                <p>تطبيق يدمج تقنيات الرؤية الحاسوبية (Vision AI) لقراءة الوصفات الطبية المكتوبة بخط اليد وتحليلها لاستخراج أسماء الأدوية.</p>
+                <div class="project-card__tags">
+                  <span>Flutter</span><span>Gemini API</span><span>Vision AI</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="#contact">تفاصيل</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card" data-category="iot" data-title="نظام الزراعة الذكية" data-tags="esp32 iot hardware">
+              <div class="project-card__image">
+                <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=900&q=80" alt="الزراعة الذكية" />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>إنترنت الأشياء</span>
+                  <span>هاردوير</span>
+                </div>
+                <h3>نظام المراقبة الزراعية</h3>
+                <p>نظام آلي يعتمد على شريحة ESP32-C3 لمراقبة رطوبة التربة ودرجة الحرارة لضبط مضخات المياه، مع محاكاة دقيقة على منصة Wokwi.</p>
+                <div class="project-card__tags">
+                  <span>ESP32-C3</span><span>C++</span><span>Wokwi</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="#contact">تفاصيل</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card" data-category="mobile" data-title="تطبيق ولاء العملاء" data-tags="mobile qr rewards">
+              <div class="project-card__image">
+                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="تطبيق الولاء" />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>موبايل</span>
+                  <span>UI/UX</span>
+                </div>
+                <h3>نظام ولاء العملاء</h3>
+                <p>واجهة تطبيق تفاعلية تتيح للعملاء مسح رموز QR لجمع النقاط واستبدالها بمكافآت داخل المتاجر المتعاقدة.</p>
+                <div class="project-card__tags">
+                  <span>Flutter</span><span>Firebase</span><span>QR Scanner</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="#contact">تفاصيل</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card" data-category="web" data-title="النظام المحاسبي" data-tags="web erp accounting">
+              <div class="project-card__image">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="النظام المحاسبي" />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>ويب</span>
+                  <span>ERP</span>
+                </div>
+                <h3>النظام المحاسبي الشامل</h3>
+                <p>هيكل متكامل لشجرة حسابات ديناميكية تتيح الإضافة والتعديل والحذف بسهولة تامة وبواجهة مستخدم احترافية.</p>
+                <div class="project-card__tags">
+                  <span>Oracle APEX</span><span>Database</span><span>PL/SQL</span>
+                </div>
+                <div class="project-card__actions">
+                  <a href="#contact">تفاصيل</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--skills">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="section-label">المهارات والتقنيات</span>
+            <h2>مكدس حديث مع تنفيذ راقٍ واحترافي.</h2>
+            <p>أستخدم الأدوات التي تضمن الأداء، المرونة، والنمو على المدى الطويل لمختلف المنصات.</p>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up">
+            <h3>تطوير التطبيقات والواجهات</h3>
+            <div class="skill-grid">
+              <article class="skill-card glass-card"><i class="fa-solid fa-mobile-screen"></i><h4>Flutter</h4><div class="skill-card__bar"><span style="width: 95%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-brands fa-html5"></i><h4>HTML5 / CSS3</h4><div class="skill-card__bar"><span style="width: 92%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-brands fa-js"></i><h4>JavaScript</h4><div class="skill-card__bar"><span style="width: 88%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-solid fa-wand-magic-sparkles"></i><h4>Tailwind CSS</h4><div class="skill-card__bar"><span style="width: 90%"></span></div></article>
+            </div>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up">
+            <h3>الواجهة الخلفية وقواعد البيانات</h3>
+            <div class="skill-grid">
+              <article class="skill-card glass-card"><i class="fa-solid fa-database"></i><h4>Oracle APEX</h4><div class="skill-card__bar"><span style="width: 94%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-solid fa-fire"></i><h4>Firebase</h4><div class="skill-card__bar"><span style="width: 90%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-solid fa-table"></i><h4>SQL / PL/SQL</h4><div class="skill-card__bar"><span style="width: 92%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-solid fa-globe"></i><h4>REST APIs</h4><div class="skill-card__bar"><span style="width: 89%"></span></div></article>
+            </div>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up">
+            <h3>الأدوات، التصميم، والأنظمة المدمجة</h3>
+            <div class="skill-grid">
+              <article class="skill-card glass-card"><i class="fa-brands fa-figma"></i><h4>UI/UX & Figma</h4><div class="skill-card__bar"><span style="width: 90%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-solid fa-microchip"></i><h4>ESP32 / IoT</h4><div class="skill-card__bar"><span style="width: 85%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-brands fa-git-alt"></i><h4>Git / GitHub</h4><div class="skill-card__bar"><span style="width: 92%"></span></div></article>
+              <article class="skill-card glass-card"><i class="fa-solid fa-robot"></i><h4>AI Integration</h4><div class="skill-card__bar"><span style="width: 88%"></span></div></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="workflow" class="section section--workflow">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="section-label">الخبرة / العملية</span>
+            <h2>عملية واضحة من الفكرة إلى الإطلاق.</h2>
+            <p>تتدفق الأعمال عبر البحث والتصميم والتطوير والاختبار والدعم المستمر.</p>
+          </div>
+
+          <div class="workflow-grid" data-aos="fade-up">
+            <article class="flow-card glass-card">
+              <span>01</span>
+              <h3>التحليل والبحث</h3>
+              <p>فهم الأهداف والجمهور والمتطلبات التقنية قبل كتابة أي سطر برمجي.</p>
+            </article>
+            <article class="flow-card glass-card">
+              <span>02</span>
+              <h3>تصميم الواجهة</h3>
+              <p>تصميم الأنظمة والتخطيطات وأنماط التفاعل بشكل يوازن بين الوضوح والجمال.</p>
+            </article>
+            <article class="flow-card glass-card">
+              <span>03</span>
+              <h3>التطوير</h3>
+              <p>تنفيذ جاهز للإنتاج باستخدام أدوات حديثة وهندسة برمجية نظيفة.</p>
+            </article>
+            <article class="flow-card glass-card">
+              <span>04</span>
+              <h3>الربط والمحاكاة</h3>
+              <p>ربط التطبيقات بواجهات برمجية وقواعد بيانات، ومحاكاة أنظمة الهاردوير إذا تطلب الأمر.</p>
+            </article>
+            <article class="flow-card glass-card">
+              <span>05</span>
+              <h3>الاختبار والنشر</h3>
+              <p>اختبارات الوصول والسرعة والتوافق وأتمتة الإطلاق للمتاجر أو الخوادم.</p>
+            </article>
+            <article class="flow-card glass-card">
+              <span>06</span>
+              <h3>الصيانة</h3>
+              <p>دعم وتطوير مستمر مع نمو المنتج وتغير احتياجات العمل.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--contact">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="section-label">تواصل</span>
+            <h2>لنصنع شيئًا استثنائيًا معًا.</h2>
+            <p>أكون متاحًا لمشاريع جديدة، تعاونات مدروسة، وأفكارًا رقمية طموحة.</p>
+          </div>
+
+          <div class="contact-shell">
+            <form class="contact-form glass-card" data-aos="fade-right">
+               <label>
+                <span>الاسم</span>
+                <input type="text" placeholder="اسمك" />
+              </label>
+              <label>
+                <span>البريد الإلكتروني</span>
+                <input type="email" placeholder="you@example.com" />
+              </label>
+              <label>
+                <span>الموضوع</span>
+                <input type="text" placeholder="استفسار عن مشروع" />
+              </label>
+              <label>
+                 <span>الرسالة</span>
+                <textarea rows="5" placeholder="أخبرني عن فكرتك وأهدافك"></textarea>
+              </label>
+              <button class="btn btn--primary" type="button">إرسال الرسالة</button>
+            </form>
+
+            <div class="contact-side" data-aos="fade-left">
+               <div class="contact-card glass-card">
+                <h3>تواصل معي</h3>
+                <ul class="contact-list">
+                  <li><i class="fa-brands fa-github"></i><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></li>
+                  <li><i class="fa-brands fa-linkedin"></i><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+                  <li><i class="fa-brands fa-facebook"></i><a href="https://facebook.com/" target="_blank" rel="noreferrer">Facebook</a></li>
+                  <li><i class="fa-brands fa-telegram"></i><a href="https://telegram.org/" target="_blank" rel="noreferrer">Telegram</a></li>
+                  <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp</a></li>
+                </ul>
+              </div>
+
+               <div class="contact-card glass-card">
+                <h3>التواصل المباشر</h3>
+                <ul class="contact-list contact-list--compact">
+                  <li><i class="fa-solid fa-envelope"></i><a href="mailto:mohieddinalansi@yourdomain.com" data-copy-email>mohieddinalansi@yourdomain.com</a></li>
+                  <li><i class="fa-solid fa-phone"></i><a href="tel:+967700000000">+967 7X XXX XXXX</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <a class="brand brand--footer" href="#hero">
+            <span class="brand__mark"></span>
+            <span class="brand__text">محي الدين العنسي</span>
+          </a>
+          <p>أصمم منتجات رقمية راقية بواجهة احترافية وتنفيذ قوي ومتين.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">من أنا</a>
+          <a href="#projects">الأعمال</a>
+          <a href="#contact">تواصل</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://facebook.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 محي الدين العنسي. جميع الحقوق محفوظة.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="العودة إلى الأعلى">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" aria-label="إغلاق المعاينة"><i class="fa-solid fa-xmark"></i></button>
+      <img id="lightboxImage" src="" alt="معاينة المشروع" />
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+  </body>
+</html>
